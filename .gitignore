@@ -1,2 +1,2 @@
-*.mat
-*.mdb
+data/datasets/BigDownstream/MODMA/files/
+data/datasets/shu_datasets/processed/
